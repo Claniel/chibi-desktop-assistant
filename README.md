@@ -9,6 +9,7 @@
 ![Offline](https://img.shields.io/badge/100%25-offline-2ea44f)
 ![Languages](https://img.shields.io/badge/languages-5-9FD6F2)
 ![License](https://img.shields.io/badge/license-MIT-lightgrey)
+[![Sponsor](https://img.shields.io/badge/Sponsor-%E2%9D%A4-ea4aaa?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/Claniel)
 
 [Features](#-features) · [Lightweight](#-light-on-your-pc) · [Languages](#-languages) · [Install](#-install) · [How to use](#-how-to-use) · [Your own character](#-make-your-own-character) · [Developers](#-for-developers)
 
