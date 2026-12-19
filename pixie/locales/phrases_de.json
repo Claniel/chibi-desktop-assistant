@@ -1,0 +1,618 @@
+{
+ "stop": [
+  "stopp",
+  "halt an",
+  "hör auf",
+  "hör auf zu reden",
+  "sei mal kurz still",
+  "sei still",
+  "ruhe jetzt, es reicht",
+  "genug, das reicht"
+ ],
+ "cancel": [
+  "vergiss es",
+  "brich ab",
+  "ich will nicht mehr",
+  "mach nichts",
+  "mach das rückgängig",
+  "schon gut",
+  "lass gut sein, egal",
+  "überspring es"
+ ],
+ "help": [
+  "was kannst du alles",
+  "was kannst du machen",
+  "wie kannst du mir helfen",
+  "was sind deine befehle",
+  "zeig mir, was du kannst",
+  "hilfe",
+  "wie funktioniert das mit dir",
+  "was für dinge kannst du"
+ ],
+ "repeat": [
+  "wiederhole",
+  "sag es nochmal",
+  "wiederhole, was du gesagt hast",
+  "was hast du gerade gesagt",
+  "ich habe dich nicht gehört, wiederhole",
+  "sag es noch einmal",
+  "bitte noch einmal",
+  "was war das, was du gesagt hast"
+ ],
+ "time": [
+  "wie spät ist es",
+  "wie viel uhr ist es",
+  "wie spät ist es jetzt",
+  "wie viel uhr haben wir",
+  "sag mir, wie spät es ist",
+  "kannst du mir die uhrzeit sagen",
+  "uhrzeit bitte",
+  "wie spät haben wir es"
+ ],
+ "date": [
+  "welches datum ist heute",
+  "welcher tag ist heute",
+  "den wievielten haben wir heute",
+  "welcher wochentag ist heute",
+  "was für ein datum ist heute",
+  "welches datum haben wir",
+  "sag mir das datum",
+  "welcher tag der woche ist heute"
+ ],
+ "mute": [
+  "schalte den ton aus",
+  "ton aus",
+  "ohne ton",
+  "stell den ton stumm",
+  "nimm den ton weg",
+  "mute den ton",
+  "mute den computer",
+  "stopp den ton am computer"
+ ],
+ "unmute": [
+  "schalte den ton ein",
+  "ton an",
+  "gib den ton zurück",
+  "mach den ton wieder an",
+  "unmute den ton",
+  "heb die stummschaltung auf",
+  "nimm die stummschaltung weg",
+  "schalte den ton wieder ein"
+ ],
+ "volume_up": [
+  "mach lauter",
+  "lauter machen",
+  "dreh lauter",
+  "erhöhe die lautstärke",
+  "lauter",
+  "lauter bitte",
+  "mach es lauter",
+  "es ist zu leise, mach lauter"
+ ],
+ "volume_down": [
+  "mach leiser",
+  "leiser machen",
+  "dreh leiser",
+  "verringere die lautstärke",
+  "leiser",
+  "es ist zu laut, mach leiser",
+  "etwas leiser",
+  "mach es ein bisschen leiser"
+ ],
+ "volume_set": [
+  "stell die lautstärke auf fünfzig",
+  "mach den ton auf dreißig prozent",
+  "lautstärke auf achtzig",
+  "stell die lautstärke auf 40",
+  "lautstärke auf die hälfte",
+  "stell den ton auf maximum",
+  "ton auf zwanzig prozent",
+  "die lautstärke soll 60 sein"
+ ],
+ "media_pause": [
+  "pause",
+  "mach pause",
+  "pausiere",
+  "stopp die musik",
+  "stopp das lied",
+  "stopp das video",
+  "pausiere die musik",
+  "halt den clip kurz an"
+ ],
+ "media_play": [
+  "weiter",
+  "spiel wieder ab",
+  "spiel die musik ab",
+  "spiel nochmal ab",
+  "spiel weiter",
+  "play",
+  "bring die musik zurück",
+  "spiel das video wieder ab"
+ ],
+ "media_next": [
+  "nächstes lied",
+  "spiel das nächste",
+  "überspring dieses lied",
+  "nächstes",
+  "spiel etwas anderes",
+  "nächstes video",
+  "überspring das",
+  "es soll das nächste lied kommen"
+ ],
+ "media_prev": [
+  "vorheriges lied",
+  "spiel das vorherige",
+  "zurück zum vorherigen lied",
+  "zurück zum vorherigen video",
+  "vorheriges",
+  "geh zum vorherigen zurück",
+  "wechsle zum vorherigen",
+  "spiel das vorherige lied nochmal"
+ ],
+ "back": [
+  "geh zurück",
+  "zurück",
+  "bring mich zurück",
+  "bring mich zur vorherigen seite",
+  "geh zur vorherigen seite",
+  "eine seite zurück",
+  "zur vorherigen seite",
+  "wieder zurück"
+ ],
+ "forward": [
+  "vor",
+  "geh vor",
+  "geh weiter",
+  "geh zur nächsten seite",
+  "vor im browser",
+  "zur nächsten seite",
+  "eine seite vor",
+  "wieder vor"
+ ],
+ "reload": [
+  "lade die seite neu",
+  "aktualisiere die seite",
+  "refresh",
+  "aktualisieren",
+  "neu laden",
+  "aktualisiere sie",
+  "lade die seite nochmal",
+  "lade diese seite neu"
+ ],
+ "tab_new": [
+  "öffne einen neuen tab",
+  "neuer tab",
+  "ich will einen neuen tab",
+  "öffne ein neues fenster",
+  "neuen tab bitte",
+  "füge einen neuen tab hinzu",
+  "mach einen neuen tab",
+  "öffne einen leeren tab"
+ ],
+ "tab_list": [
+  "welche tabs sind offen",
+  "welche tabs habe ich",
+  "zeig mir die tabs",
+  "zähl die tabs auf",
+  "sag mir, welche tabs es gibt",
+  "was ist in meinen tabs",
+  "lies die tabs vor",
+  "wie viele tabs habe ich offen"
+ ],
+ "read": [
+  "lies mir die seite vor",
+  "lies diese seite vor",
+  "lies den artikel vor",
+  "lies mir das vor",
+  "lies es mir vor",
+  "lies, was da steht",
+  "lies den text der seite vor",
+  "lies die seite laut vor"
+ ],
+ "summarize": [
+  "fasse die seite zusammen",
+  "fasse mir den artikel zusammen",
+  "kurz, was steht da",
+  "mach eine zusammenfassung",
+  "sag mir kurz, worum es geht",
+  "gib mir eine kurze zusammenfassung",
+  "fasse mir das zusammen",
+  "zusammenfassung der seite"
+ ],
+ "pixie_hide": [
+  "versteck dich",
+  "verschwinde",
+  "geh vom bildschirm",
+  "versteck dich kurz",
+  "werde unsichtbar",
+  "zeig dich nicht",
+  "versteck dich vor dem bildschirm",
+  "verschwinde kurz"
+ ],
+ "pixie_show": [
+  "zeig dich",
+  "erscheine",
+  "komm auf den bildschirm",
+  "komm her",
+  "wo bist du, zeig dich",
+  "komm schon, erscheine",
+  "zeig dich auf dem bildschirm",
+  "erscheine auf meinem bildschirm"
+ ],
+ "pixie_sleep": [
+  "schlaf ein",
+  "geh schlafen",
+  "geh ins bett",
+  "schlaf ein bisschen",
+  "ruh dich aus",
+  "hör nicht mehr zu",
+  "hör auf, mir zuzuhören",
+  "gute nacht, schlaf ein"
+ ],
+ "pixie_wake": [
+  "wach auf",
+  "steh auf",
+  "bist du wach",
+  "aufstehen",
+  "es ist zeit aufzuwachen",
+  "komm schon, wach auf",
+  "komm aus dem schlaf zurück",
+  "genug geschlafen"
+ ],
+ "pixie_side": [
+  "geh nach links",
+  "geh links",
+  "geh nach rechts",
+  "geh auf die rechte seite",
+  "geh rechts hin",
+  "stell dich nach links",
+  "bewege dich nach rechts",
+  "geh auf die linke seite"
+ ],
+ "pixie_monitor": [
+  "geh auf den anderen monitor",
+  "wechsle auf den zweiten bildschirm",
+  "geh auf den ersten monitor",
+  "geh auf den nächsten monitor",
+  "geh auf den zweiten monitor",
+  "wechsle auf den anderen bildschirm",
+  "auf den anderen bildschirm",
+  "geh auf den dritten monitor"
+ ],
+ "voice_louder": [
+  "sprich lauter",
+  "lautere stimme",
+  "rede lauter",
+  "ich höre dich nicht, sprich lauter",
+  "mach deine stimme lauter",
+  "erhebe deine stimme",
+  "sprich mit lauter stimme",
+  "sprich lauter bitte"
+ ],
+ "voice_quieter": [
+  "sprich leiser",
+  "leisere stimme",
+  "rede leiser",
+  "mach deine stimme leiser",
+  "senke deine stimme",
+  "schrei nicht, sprich leise",
+  "sprich ruhiger",
+  "flüstere leiser"
+ ],
+ "voice_faster": [
+  "sprich schneller",
+  "rede schneller",
+  "beschleunige deine stimme",
+  "sprich etwas schneller",
+  "ein bisschen schneller",
+  "sprich zügiger",
+  "sprich schneller bitte",
+  "du sprichst zu langsam"
+ ],
+ "voice_slower": [
+  "sprich langsamer",
+  "rede langsamer",
+  "verlangsame deine stimme",
+  "sprich etwas langsamer",
+  "ein bisschen langsamer",
+  "du sprichst zu schnell",
+  "verlangsame das tempo",
+  "sprich es langsamer aus"
+ ],
+ "voice_who": [
+  "in welchem voicechat bin ich",
+  "mit wem spreche ich",
+  "wer ist im voicechat",
+  "wer ist im kanal",
+  "wer ist gerade im sprachkanal",
+  "mit wem bin ich im voice",
+  "wer spricht in discord",
+  "wer ist im sprachkanal"
+ ],
+ "browser_open": [
+  "öffne den browser",
+  "starte den browser",
+  "mach den browser auf",
+  "öffne das internet",
+  "ich will den browser",
+  "starte das internet",
+  "öffne chrome",
+  "schalte den browser ein"
+ ],
+ "timer_cancel": [
+  "stopp den timer",
+  "entferne den timer",
+  "brich den timer ab",
+  "schalte den wecker aus",
+  "stopp den wecker",
+  "lösche den timer",
+  "setz den timer zurück",
+  "ich will den timer nicht mehr"
+ ],
+ "screen_look": [
+  "was ist auf meinem bildschirm",
+  "was siehst du auf dem bildschirm",
+  "schau auf meinen bildschirm",
+  "sieh nach, was auf dem bildschirm ist",
+  "beschreib mir den bildschirm",
+  "sag mir, was auf dem monitor ist",
+  "was ist auf dem bildschirm zu sehen",
+  "was sehe ich gerade"
+ ],
+ "mic_mode_off": [
+  "hör auf, ins mikrofon zu sprechen",
+  "sprich nicht mehr in discord",
+  "hör auf, im mikrofon zu reden",
+  "geh vom mikrofon weg",
+  "hör auf, in discord zu sprechen",
+  "antworte nicht im mikrofon",
+  "hör auf, mit den jungs zu reden",
+  "sprich nicht im chat"
+ ],
+ "yt_first": [
+  "spiel das erste video ab",
+  "spiel das erste lied ab",
+  "starte den ersten clip",
+  "spiel das erste",
+  "spiel das erste ergebnis bei den videos ab",
+  "klick auf das erste video",
+  "spiel die erste ab",
+  "wähl das erste video aus und spiel es ab"
+ ],
+ "timer": [
+  "stell einen timer auf fünf minuten",
+  "timer zehn minuten",
+  "stopp mir zwei minuten",
+  "weck mich in einer halben stunde",
+  "stell einen wecker auf eine stunde",
+  "ich brauche einen timer für drei minuten",
+  "stell einen timer auf dreißig sekunden",
+  "timer für zwanzig minuten"
+ ],
+ "scroll": [
+  "scroll nach unten",
+  "blättere nach unten",
+  "geh nach unten",
+  "scroll nach oben",
+  "geh nach oben",
+  "geh ganz nach unten",
+  "geh ans ende der seite",
+  "geh ganz nach oben"
+ ],
+ "open_result": [
+  "öffne das erste ergebnis",
+  "öffne den zweiten link",
+  "öffne das dritte ergebnis",
+  "klick auf das erste ergebnis",
+  "öffne ergebnis nummer vier",
+  "geh in das zweite ergebnis",
+  "öffne das letzte ergebnis",
+  "öffne die fünfte seite"
+ ],
+ "read_result": [
+  "lies das erste ergebnis vor",
+  "lies das zweite ergebnis vor",
+  "lies mir den dritten link vor",
+  "lies ergebnis nummer zwei vor",
+  "lies das erste ergebnis",
+  "was steht im ersten ergebnis",
+  "lies das letzte ergebnis vor",
+  "lies mir den ersten link vor"
+ ],
+ "tab_go": [
+  "geh zum ersten tab",
+  "wechsle zum zweiten tab",
+  "geh zum dritten tab",
+  "zeig mir den vierten tab",
+  "geh zurück zum ersten tab",
+  "tab nummer zwei",
+  "geh zu tab drei",
+  "wechsle zum fünften tab"
+ ],
+ "yt_volume": [
+  "mach youtube leiser",
+  "mach youtube lauter",
+  "youtube-lautstärke auf fünfzig",
+  "stell die videolautstärke auf dreißig",
+  "mach youtube ein bisschen leiser",
+  "mach das video um zehn lauter",
+  "stell youtube auf zwanzig prozent",
+  "mach die musik auf youtube leiser"
+ ],
+ "yt_seek": [
+  "spul zehn sekunden vor",
+  "spul dreißig sekunden zurück",
+  "spring eine minute vor",
+  "spul fünf sekunden zurück",
+  "spring zwei minuten vor",
+  "spul das video zehn sekunden zurück",
+  "spring zwanzig sekunden vor",
+  "spul eine minute zurück"
+ ],
+ "open_site": [
+  "öffne youtube",
+  "öffne facebook",
+  "öffne google",
+  "geh auf instagram",
+  "öffne die netflix-seite",
+  "öffne twitch",
+  "geh auf github",
+  "öffne meine mails"
+ ],
+ "decoy:chat": [
+  "wie geht es dir heute",
+  "erzähl mir einen witz",
+  "was ist die hauptstadt von frankreich",
+  "warum ist der himmel blau",
+  "was hältst du von katzen",
+  "vielen dank",
+  "was soll ich zum abendessen kochen",
+  "wer bist du",
+  "hast du mich lieb",
+  "gute nacht freundin",
+  "was ist fünfundzwanzig mal vier",
+  "was ist der höchste berg der welt",
+  "was ist gestern passiert",
+  "hast du freunde",
+  "erzähl mir etwas interessantes",
+  "was ist quantenphysik",
+  "wie macht man pfannkuchen",
+  "weißt du, was mir passiert ist",
+  "heute ist das wetter richtig schön",
+  "ich weiß nicht, was ich tun soll",
+  "dieses spiel ist sehr schwer",
+  "was denkst du darüber",
+  "bitte erkläre mir, wie das internet funktioniert",
+  "hilf mir, die aufgabe zu lösen",
+  "lohnt es sich, programmieren zu lernen"
+ ],
+ "decoy:search": [
+  "suche ein pfannkuchenrezept",
+  "such bei google nach dem wetter",
+  "finde informationen über vulkane",
+  "such nach preisen für grafikkarten",
+  "google, wie man eine krawatte bindet"
+ ],
+ "decoy:site_search": [
+  "schreib katzen in die suchleiste",
+  "gib neue schuhe ins suchfeld ein",
+  "schreib grafikkarte in die suche",
+  "schreib rezepte in die suche",
+  "such auf der seite nach kopfhörern"
+ ],
+ "decoy:youtube": [
+  "such auf youtube nach musik zum lernen",
+  "spiel auf youtube rap ab",
+  "finde mir ein kochvideo auf youtube",
+  "such auf youtube nach gitarrenunterricht",
+  "spiel mir ein lied auf youtube ab"
+ ],
+ "decoy:type": [
+  "schreib hallo wie geht es dir",
+  "tipp meinen namen auf der tastatur",
+  "gib den text hallo an alle ein",
+  "schreib hier auf, dass ich mich verspäte",
+  "schreib dort guten tag"
+ ],
+ "decoy:press": [
+  "drücke enter",
+  "drücke strg c",
+  "drücke tab",
+  "drücke escape",
+  "drücke die leertaste"
+ ],
+ "decoy:close_app": [
+  "schließe discord",
+  "schließe steam",
+  "beende das programm",
+  "beende den prozess",
+  "schließe den taschenrechner"
+ ],
+ "decoy:tab_close": [
+  "schließe den tab",
+  "schließe diesen tab",
+  "schließe den zweiten tab",
+  "schließe die seite",
+  "entferne diesen tab"
+ ],
+ "decoy:browser_close": [
+  "schließe den browser",
+  "beende den browser",
+  "schließe chrome",
+  "schließe das internet",
+  "stopp den browser"
+ ],
+ "decoy:pixie_quit": [
+  "schließ dich",
+  "schalte dich aus",
+  "beende das programm hier",
+  "stopp das programm",
+  "schalte den assistenten aus"
+ ],
+ "decoy:mic_say": [
+  "sag im mikrofon, dass ich komme",
+  "sag ihnen, dass ich mich verspäte",
+  "sag den jungs hallo",
+  "sag in discord, dass ich da bin",
+  "sag allen, dass wir anfangen"
+ ],
+ "decoy:mic_mode_on": [
+  "sprich im mikrofon",
+  "sprich in discord",
+  "antworte im mikrofon",
+  "rede im chat",
+  "sprich mit den jungs"
+ ],
+ "decoy:discord_msg": [
+  "schick johann eine nachricht in discord",
+  "schreib peter in discord, dass ich komme",
+  "schick maria in discord ein hallo",
+  "schick ihm eine nachricht, dass ich mich verspäte",
+  "schreib ihm in discord, dass ich bereit bin"
+ ],
+ "decoy:open_app": [
+  "öffne die discord-app",
+  "starte steam",
+  "starte den taschenrechner",
+  "öffne den editor",
+  "starte spotify"
+ ],
+ "decoy:remind": [
+  "erinnere mich in fünf minuten daran, den ofen auszuschalten",
+  "erinnere mich in einer stunde daran, mama anzurufen",
+  "erinnere mich in zehn minuten an den tee",
+  "erinnere mich in zwanzig minuten daran loszugehen",
+  "erinnere mich in zwei stunden an das treffen"
+ ],
+ "pixie_act": [
+  "tanz",
+  "tanze",
+  "tanz für mich",
+  "tanz ein bisschen",
+  "setz dich",
+  "setz dich hin",
+  "setz dich kurz hin",
+  "nimm platz",
+  "richte dich auf",
+  "winke",
+  "winke mir",
+  "winke zum gruß",
+  "hüpf",
+  "hüpf vor freude",
+  "freu dich"
+ ],
+ "pixie_look": [
+  "werde groß",
+  "sei groß",
+  "wachse",
+  "die große version",
+  "werde klein",
+  "sei klein",
+  "schrumpfe",
+  "die kleine version",
+  "wechsle zur großen version",
+  "wechsle zur kleinen version",
+  "mach dich groß",
+  "mach dich klein"
+ ]
+}

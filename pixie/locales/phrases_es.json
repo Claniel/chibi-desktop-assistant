@@ -1,0 +1,618 @@
+{
+ "stop": [
+  "para",
+  "detente",
+  "para ya",
+  "deja de hablar",
+  "cállate un momento",
+  "silencio",
+  "calla ya, basta",
+  "suficiente, ya está"
+ ],
+ "cancel": [
+  "no importa",
+  "cancela",
+  "ya no quiero",
+  "no hagas nada",
+  "cancélalo",
+  "no hace falta",
+  "déjalo, da igual",
+  "sáltalo"
+ ],
+ "help": [
+  "qué puedes hacer",
+  "qué sabes hacer",
+  "en qué me puedes ayudar",
+  "cuáles son tus comandos",
+  "enséñame lo que sabes hacer",
+  "ayuda",
+  "cómo se usa esto contigo",
+  "qué cosas sabes hacer"
+ ],
+ "repeat": [
+  "repite",
+  "dilo otra vez",
+  "repite lo que dijiste",
+  "qué dijiste hace un momento",
+  "no te oí, repite",
+  "dilo de nuevo",
+  "una vez más por favor",
+  "qué fue lo que dijiste"
+ ],
+ "time": [
+  "qué hora es",
+  "qué hora es ahora",
+  "me dices la hora",
+  "qué hora tenemos",
+  "dime qué hora es",
+  "la hora por favor",
+  "tienes hora",
+  "qué hora es ahora mismo"
+ ],
+ "date": [
+  "a qué día estamos",
+  "qué día es hoy",
+  "qué fecha es hoy",
+  "a cuánto estamos hoy",
+  "dime la fecha",
+  "qué día de la semana es hoy",
+  "cuál es la fecha de hoy",
+  "qué día es hoy de la semana"
+ ],
+ "mute": [
+  "silencia el sonido",
+  "apaga el sonido",
+  "sin sonido",
+  "quita el sonido",
+  "mutea el sonido",
+  "mutea el ordenador",
+  "silencia el ordenador",
+  "para el sonido del ordenador"
+ ],
+ "unmute": [
+  "activa el sonido",
+  "pon el sonido",
+  "devuelve el sonido",
+  "vuelve a poner el sonido",
+  "desmutea el sonido",
+  "quita el silencio",
+  "quita el mute",
+  "enciende el sonido otra vez"
+ ],
+ "volume_up": [
+  "sube el volumen",
+  "sube el sonido",
+  "ponlo más alto",
+  "más volumen",
+  "más alto",
+  "más alto por favor",
+  "sube un poco",
+  "se oye muy bajo, súbelo"
+ ],
+ "volume_down": [
+  "baja el volumen",
+  "baja el sonido",
+  "más bajo",
+  "ponlo más bajo",
+  "reduce el volumen",
+  "se oye muy alto, bájalo",
+  "un poco más bajo",
+  "bájalo un poco"
+ ],
+ "volume_set": [
+  "pon el volumen al cincuenta",
+  "pon el sonido al treinta por ciento",
+  "volumen al ochenta",
+  "ajusta el volumen a 40",
+  "volumen a la mitad",
+  "pon el volumen al máximo",
+  "sonido al veinte por ciento",
+  "que el volumen sea 60"
+ ],
+ "media_pause": [
+  "pausa",
+  "pon pausa",
+  "pausa la música",
+  "para la música",
+  "para la canción",
+  "para el vídeo",
+  "pausa el vídeo",
+  "para el clip un momento"
+ ],
+ "media_play": [
+  "continúa",
+  "reproduce otra vez",
+  "pon la música",
+  "reanuda",
+  "sigue reproduciendo",
+  "play",
+  "vuelve a poner la música",
+  "pon el vídeo otra vez"
+ ],
+ "media_next": [
+  "siguiente canción",
+  "pon la siguiente",
+  "salta esta canción",
+  "siguiente",
+  "pon otra cosa",
+  "siguiente vídeo",
+  "sáltate esta",
+  "que sea la siguiente canción"
+ ],
+ "media_prev": [
+  "canción anterior",
+  "pon la anterior",
+  "vuelve a la canción anterior",
+  "vuelve al vídeo anterior",
+  "anterior",
+  "vuelve a la anterior",
+  "ve a la anterior",
+  "pon otra vez la canción anterior"
+ ],
+ "back": [
+  "vuelve atrás",
+  "atrás",
+  "llévame atrás",
+  "llévame a la página anterior",
+  "ve a la página anterior",
+  "vuelve una página atrás",
+  "a la página anterior",
+  "atrás otra vez"
+ ],
+ "forward": [
+  "adelante",
+  "ve adelante",
+  "avanza",
+  "ve a la página siguiente",
+  "adelante en el navegador",
+  "a la página siguiente",
+  "avanza una página",
+  "vuelve adelante"
+ ],
+ "reload": [
+  "recarga la página",
+  "actualiza la página",
+  "refresca",
+  "refresh",
+  "recarga",
+  "actualízala",
+  "carga la página otra vez",
+  "actualiza esta página"
+ ],
+ "tab_new": [
+  "abre una pestaña nueva",
+  "pestaña nueva",
+  "quiero una pestaña nueva",
+  "abre una nueva pestaña",
+  "una pestaña nueva por favor",
+  "añade una pestaña nueva",
+  "crea una pestaña nueva",
+  "abre una pestaña vacía"
+ ],
+ "tab_list": [
+  "qué pestañas están abiertas",
+  "qué pestañas tengo",
+  "muéstrame las pestañas",
+  "enumera las pestañas",
+  "dime qué pestañas hay",
+  "qué hay en las pestañas",
+  "lee las pestañas",
+  "cuántas pestañas tengo abiertas"
+ ],
+ "read": [
+  "léeme la página",
+  "lee esta página",
+  "lee el artículo",
+  "léeme esto",
+  "léemelo",
+  "lee lo que dice",
+  "lee el texto de la página",
+  "lee la página en voz alta"
+ ],
+ "summarize": [
+  "resume la página",
+  "resúmeme el artículo",
+  "qué dice, en resumen",
+  "haz un resumen",
+  "dime brevemente de qué trata",
+  "dame un resumen corto",
+  "resúmeme esto",
+  "resumen de la página"
+ ],
+ "pixie_hide": [
+  "escóndete",
+  "desaparece",
+  "quítate de la pantalla",
+  "escóndete un momento",
+  "hazte invisible",
+  "no te muestres",
+  "escóndete de la pantalla",
+  "desaparece un momento"
+ ],
+ "pixie_show": [
+  "muéstrate",
+  "aparece",
+  "sal a la pantalla",
+  "ven aquí",
+  "dónde estás, muéstrate",
+  "venga, aparece",
+  "muéstrate en la pantalla",
+  "aparece en mi pantalla"
+ ],
+ "pixie_sleep": [
+  "duérmete",
+  "ve a dormir",
+  "vete a dormir",
+  "duerme un rato",
+  "descansa",
+  "no escuches más",
+  "deja de escucharme",
+  "buenas noches, duérmete"
+ ],
+ "pixie_wake": [
+  "despierta",
+  "levántate",
+  "estás despierta",
+  "arriba",
+  "es hora de despertar",
+  "venga, despierta",
+  "vuelve del sueño",
+  "ya basta de dormir"
+ ],
+ "pixie_side": [
+  "ve a la izquierda",
+  "ve hacia la izquierda",
+  "muévete a la derecha",
+  "ponte en el lado derecho",
+  "ve a la derecha",
+  "colócate a la izquierda",
+  "ve hacia la derecha",
+  "muévete al lado izquierdo"
+ ],
+ "pixie_monitor": [
+  "ve al otro monitor",
+  "muévete a la segunda pantalla",
+  "pasa al primer monitor",
+  "ve al siguiente monitor",
+  "ve al segundo monitor",
+  "muévete a la otra pantalla",
+  "a la otra pantalla",
+  "ve al tercer monitor"
+ ],
+ "voice_louder": [
+  "habla más alto",
+  "voz más alta",
+  "habla más fuerte",
+  "no te oigo, habla más alto",
+  "sube la voz",
+  "aumenta tu voz",
+  "habla en voz alta",
+  "habla con voz fuerte"
+ ],
+ "voice_quieter": [
+  "habla más bajo",
+  "voz más baja",
+  "habla más bajito",
+  "baja la voz",
+  "reduce tu voz",
+  "no grites, habla bajito",
+  "baja el tono de voz",
+  "susurra más bajito"
+ ],
+ "voice_faster": [
+  "habla más rápido",
+  "habla más deprisa",
+  "acelera la voz",
+  "habla un poco más rápido",
+  "un poco más rápido",
+  "acelera el habla",
+  "habla más rápido por favor",
+  "hablas muy lento"
+ ],
+ "voice_slower": [
+  "habla más despacio",
+  "habla más lento",
+  "ralentiza la voz",
+  "habla un poco más despacio",
+  "un poco más despacio",
+  "hablas muy rápido",
+  "baja el ritmo",
+  "pronuncia más despacio"
+ ],
+ "voice_who": [
+  "en qué canal de voz estoy",
+  "con quién hablo",
+  "quién está en el canal de voz",
+  "quién está en el canal",
+  "quiénes están en el chat de voz",
+  "con quién estoy en voz",
+  "quién habla en discord",
+  "quiénes están en el canal de voz"
+ ],
+ "browser_open": [
+  "abre el navegador",
+  "inicia el navegador",
+  "arranca el navegador",
+  "abre internet",
+  "quiero el navegador",
+  "pon internet",
+  "abre chrome",
+  "enciende el navegador"
+ ],
+ "timer_cancel": [
+  "para el temporizador",
+  "quita el temporizador",
+  "cancela el temporizador",
+  "apaga la alarma",
+  "para el despertador",
+  "anula el temporizador",
+  "borra el temporizador",
+  "ya no quiero el temporizador"
+ ],
+ "screen_look": [
+  "qué hay en mi pantalla",
+  "qué ves en la pantalla",
+  "mira mi pantalla",
+  "mira qué hay en la pantalla",
+  "descríbeme la pantalla",
+  "dime qué hay en el monitor",
+  "qué se ve en la pantalla",
+  "qué estoy mirando ahora"
+ ],
+ "mic_mode_off": [
+  "deja de hablar por el micrófono",
+  "no hables más en discord",
+  "deja de hablar en el micro",
+  "sal del micrófono",
+  "deja de hablar en discord",
+  "no respondas por el micrófono",
+  "deja de hablar con los chicos",
+  "no hables en el chat"
+ ],
+ "yt_first": [
+  "pon el primer vídeo",
+  "pon la primera canción",
+  "reproduce el primer clip",
+  "pon el primero",
+  "pon el primer resultado de los vídeos",
+  "haz clic en el primer vídeo",
+  "pon la primera",
+  "elige el primer vídeo y ponlo"
+ ],
+ "timer": [
+  "pon un temporizador de cinco minutos",
+  "temporizador diez minutos",
+  "cronométrame dos minutos",
+  "despiértame en media hora",
+  "pon una alarma para dentro de una hora",
+  "necesito un temporizador de tres minutos",
+  "pon un temporizador de treinta segundos",
+  "temporizador de veinte minutos"
+ ],
+ "scroll": [
+  "desplázate hacia abajo",
+  "baja la página",
+  "baja",
+  "desplázate hacia arriba",
+  "sube",
+  "ve hasta el fondo",
+  "ve al final de la página",
+  "vuelve arriba del todo"
+ ],
+ "open_result": [
+  "abre el primer resultado",
+  "abre el segundo enlace",
+  "abre el tercer resultado",
+  "haz clic en el primer resultado",
+  "abre el resultado número cuatro",
+  "entra en el segundo resultado",
+  "abre el último resultado",
+  "abre el quinto sitio"
+ ],
+ "read_result": [
+  "lee el primer resultado",
+  "lee el segundo resultado",
+  "léeme el tercer enlace",
+  "lee el resultado número dos",
+  "lee en voz alta el primer resultado",
+  "qué dice el primer resultado",
+  "lee el último resultado",
+  "léeme el primer enlace"
+ ],
+ "tab_go": [
+  "ve a la primera pestaña",
+  "cambia a la segunda pestaña",
+  "ve a la tercera pestaña",
+  "muéstrame la cuarta pestaña",
+  "vuelve a la primera pestaña",
+  "pestaña número dos",
+  "ve a la pestaña tres",
+  "pasa a la quinta pestaña"
+ ],
+ "yt_volume": [
+  "baja el volumen de youtube",
+  "sube youtube",
+  "volumen de youtube al cincuenta",
+  "pon el volumen del vídeo al treinta",
+  "baja youtube un poco",
+  "sube el vídeo diez",
+  "pon youtube al veinte por ciento",
+  "pon la música de youtube más baja"
+ ],
+ "yt_seek": [
+  "adelanta diez segundos",
+  "retrocede treinta segundos",
+  "salta un minuto adelante",
+  "retrocede cinco segundos",
+  "salta dos minutos adelante",
+  "atrasa el vídeo diez segundos",
+  "avanza veinte segundos",
+  "vuelve un minuto atrás"
+ ],
+ "open_site": [
+  "abre youtube",
+  "abre facebook",
+  "abre google",
+  "entra en instagram",
+  "abre la página de netflix",
+  "abre twitch",
+  "entra en github",
+  "abre el correo"
+ ],
+ "decoy:chat": [
+  "cómo estás hoy",
+  "cuéntame un chiste",
+  "cuál es la capital de francia",
+  "por qué el cielo es azul",
+  "qué piensas de los gatos",
+  "muchas gracias",
+  "qué cocino para cenar",
+  "quién eres",
+  "me quieres",
+  "buenas noches amiga",
+  "cuánto es veinticinco por cuatro",
+  "cuál es la montaña más alta del mundo",
+  "qué pasó ayer",
+  "tienes amigos",
+  "cuéntame algo interesante",
+  "qué es la física cuántica",
+  "cómo se hacen tortitas",
+  "sabes lo que me pasó",
+  "hoy hace muy buen tiempo",
+  "no sé qué hacer",
+  "este juego es muy difícil",
+  "tú qué piensas de esto",
+  "por favor explícame cómo funciona internet",
+  "ayúdame a resolver el problema",
+  "merece la pena estudiar programación"
+ ],
+ "decoy:search": [
+  "busca una receta de tortitas",
+  "busca en google el tiempo",
+  "búscame información sobre volcanes",
+  "busca precios de tarjetas gráficas",
+  "googlea cómo se hace un nudo de corbata"
+ ],
+ "decoy:site_search": [
+  "escribe gatos en el buscador",
+  "introduce zapatillas nuevas en el campo de búsqueda",
+  "en el buscador escribe tarjeta gráfica",
+  "escribe recetas en la búsqueda",
+  "busca auriculares en el sitio"
+ ],
+ "decoy:youtube": [
+  "busca en youtube música para estudiar",
+  "pon rap en youtube",
+  "búscame un vídeo de cocina en youtube",
+  "busca en youtube clases de guitarra",
+  "ponme una canción en youtube"
+ ],
+ "decoy:type": [
+  "escribe hola cómo estás",
+  "escribe mi nombre con el teclado",
+  "introduce el texto hola a todos",
+  "apunta aquí que llegaré tarde",
+  "escríbeme ahí buenas tardes"
+ ],
+ "decoy:press": [
+  "pulsa enter",
+  "pulsa control c",
+  "pulsa tab",
+  "pulsa escape",
+  "pulsa espacio"
+ ],
+ "decoy:close_app": [
+  "cierra discord",
+  "cierra steam",
+  "apaga el programa",
+  "mata el proceso",
+  "cierra la calculadora"
+ ],
+ "decoy:tab_close": [
+  "cierra la pestaña",
+  "cierra esta pestaña",
+  "cierra la segunda pestaña",
+  "cierra la página",
+  "quita esta pestaña"
+ ],
+ "decoy:browser_close": [
+  "cierra el navegador",
+  "apaga el navegador",
+  "cierra chrome",
+  "cierra internet",
+  "para el navegador"
+ ],
+ "decoy:pixie_quit": [
+  "ciérrate",
+  "apágate",
+  "sal del programa",
+  "para el programa",
+  "apaga el asistente"
+ ],
+ "decoy:mic_say": [
+  "di por el micrófono que voy",
+  "diles que llegaré tarde",
+  "dile a los chicos hola",
+  "di en discord que estoy aquí",
+  "diles a todos que empezamos"
+ ],
+ "decoy:mic_mode_on": [
+  "habla por el micrófono",
+  "habla en discord",
+  "responde por el micrófono",
+  "habla en el chat",
+  "habla con los chicos"
+ ],
+ "decoy:discord_msg": [
+  "manda un mensaje en discord a iván",
+  "escribe en discord a pedro que voy",
+  "envíale a maría un hola en discord",
+  "mándale un mensaje de que llego tarde",
+  "escríbele en discord que estoy listo"
+ ],
+ "decoy:open_app": [
+  "abre la aplicación de discord",
+  "abre steam",
+  "inicia la calculadora",
+  "abre el bloc de notas",
+  "abre spotify"
+ ],
+ "decoy:remind": [
+  "recuérdame en cinco minutos apagar el horno",
+  "recuérdame en una hora llamar a mamá",
+  "recuérdame en diez minutos lo del té",
+  "en veinte minutos recuérdame que salga",
+  "recuérdame en dos horas la reunión"
+ ],
+ "pixie_act": [
+  "baila",
+  "ponte a bailar",
+  "baila para mí",
+  "baila un poco",
+  "siéntate",
+  "siéntate un rato",
+  "toma asiento",
+  "ponte de pie",
+  "saluda",
+  "saluda con la mano",
+  "agita la mano",
+  "alégrate",
+  "celebra",
+  "da un salto",
+  "ponte derecha"
+ ],
+ "pixie_look": [
+  "ponte grande",
+  "sé grande",
+  "crece",
+  "la versión grande",
+  "ponte pequeña",
+  "sé pequeña",
+  "encógete",
+  "la versión pequeña",
+  "cambia a la versión grande",
+  "cambia a la versión pequeña",
+  "hazte grande",
+  "hazte pequeña"
+ ]
+}

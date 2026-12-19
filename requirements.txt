@@ -1,0 +1,25 @@
+PySide6-Essentials
+sounddevice
+soundfile
+numpy
+webrtcvad-wheels
+faster-whisper
+nvidia-cublas-cu12
+piper-tts
+bgmtts3 @ https://huggingface.co/monydochev/bgmtts3/resolve/0aaccbe5fecad26040336184acaf0697d750bde0/bgmtts3-0.1.1-py3-none-any.whl#sha256=66eed2d1b9fe93ccedffe69e0e1c5a1edbf7f334b813e8e09b4637767b60718b
+bgmtts2 @ https://huggingface.co/monydochev/bgmtts2/resolve/b5385e1f0ed732bcff7d3172445de6f0f3650787/bgmtts2-0.4.9-py3-none-any.whl#sha256=3aa406ed1999b8b3abf35776b8c3f1fc2256cf3ff1783a1fceea1bdb7b5e7ffa
+playwright
+trafilatura
+pycaw
+comtypes
+rapidfuzz
+onnxruntime
+tokenizers
+httpx
+psutil
+pillow
+uiautomation
+websockets
+# тестове
+pytest
+pytest-timeout

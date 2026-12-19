@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "Pixie – връзка с Brave",
+  "short_name": "Pixie",
+  "version": "1.0.0",
+  "description": "Позволява на гласовото асистентче Pixie на този компютър да сменя табове, да отваря и чете страници и да управлява звука на Ютуб. Връзката е само до 127.0.0.1, с ключ.",
+  "minimum_chrome_version": "116",
+  "permissions": ["tabs", "scripting", "alarms"],
+  "host_permissions": ["<all_urls>"],
+  "background": { "service_worker": "bg.js" },
+  "icons": { "128": "icon.png" }
+}

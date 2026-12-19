@@ -1,0 +1,619 @@
+{
+ "stop": [
+  "stop",
+  "stop it",
+  "stop it now",
+  "stop talking",
+  "be quiet for a moment",
+  "shut up",
+  "quiet, that's enough",
+  "enough, that's all"
+ ],
+ "cancel": [
+  "never mind",
+  "cancel that",
+  "i don't want to anymore",
+  "don't do anything",
+  "cancel it",
+  "no need",
+  "forget it, it doesn't matter",
+  "skip it"
+ ],
+ "help": [
+  "what can you do",
+  "what are you able to do",
+  "how can you help me",
+  "what are your commands",
+  "show me what you can do",
+  "help",
+  "how do i use you",
+  "what kind of things can you do"
+ ],
+ "repeat": [
+  "repeat",
+  "say it again",
+  "repeat what you said",
+  "what did you just say",
+  "i didn't hear you, repeat that",
+  "say that again",
+  "one more time please",
+  "what was that you said"
+ ],
+ "time": [
+  "what time is it",
+  "what's the time",
+  "what time is it now",
+  "what time is it right now",
+  "tell me the time",
+  "what's the time now",
+  "do you know the time",
+  "time please"
+ ],
+ "date": [
+  "what's the date today",
+  "what day is it today",
+  "what date is it today",
+  "what day are we on",
+  "what's today's date",
+  "what's the date",
+  "tell me the date",
+  "which day of the week is it today"
+ ],
+ "mute": [
+  "mute the sound",
+  "turn off the sound",
+  "no sound",
+  "mute the computer",
+  "remove the sound",
+  "mute it",
+  "mute the audio",
+  "silence the computer"
+ ],
+ "unmute": [
+  "unmute",
+  "turn the sound on",
+  "bring the sound back",
+  "put the sound back on",
+  "unmute the sound",
+  "turn off mute",
+  "remove the mute",
+  "turn the sound on again"
+ ],
+ "volume_up": [
+  "turn it up",
+  "turn up the volume",
+  "make it louder",
+  "raise the volume",
+  "louder",
+  "louder please",
+  "put it louder",
+  "it's too quiet, turn it up"
+ ],
+ "volume_down": [
+  "turn it down",
+  "turn down the volume",
+  "quieter",
+  "make it quieter",
+  "lower the volume",
+  "it's too loud, turn it down",
+  "a bit quieter",
+  "lower it a little"
+ ],
+ "volume_set": [
+  "set the volume to fifty",
+  "make the volume thirty percent",
+  "volume to eighty",
+  "set the volume to 40",
+  "volume to half",
+  "set the volume to maximum",
+  "volume to twenty percent",
+  "the volume should be 60"
+ ],
+ "media_pause": [
+  "pause",
+  "hit pause",
+  "pause it",
+  "stop the music",
+  "stop the song",
+  "stop the video",
+  "pause the music",
+  "stop the clip for a moment"
+ ],
+ "media_play": [
+  "continue",
+  "play again",
+  "play the music",
+  "resume",
+  "keep playing",
+  "play",
+  "bring the music back",
+  "play the video again"
+ ],
+ "media_next": [
+  "next song",
+  "play the next one",
+  "skip this song",
+  "next",
+  "play something else",
+  "next video",
+  "skip this one",
+  "let's have the next song"
+ ],
+ "media_prev": [
+  "previous song",
+  "play the previous one",
+  "go back to the previous song",
+  "go back to the previous video",
+  "previous",
+  "back to the previous one",
+  "go to the previous one",
+  "play the previous song again"
+ ],
+ "back": [
+  "go back",
+  "back",
+  "take me back",
+  "take me back to the previous page",
+  "go to the previous page",
+  "go back a page",
+  "to the previous page",
+  "back again"
+ ],
+ "forward": [
+  "forward",
+  "go forward",
+  "go ahead",
+  "go to the next page",
+  "forward in the browser",
+  "to the next page",
+  "move forward",
+  "go forward again"
+ ],
+ "reload": [
+  "reload the page",
+  "refresh the page",
+  "refresh",
+  "reload",
+  "reload it",
+  "update the page",
+  "load the page again",
+  "refresh this page"
+ ],
+ "tab_new": [
+  "open a new tab",
+  "new tab",
+  "i want a new tab",
+  "open a new window tab",
+  "new tab please",
+  "add a new tab",
+  "make a new tab",
+  "open an empty tab"
+ ],
+ "tab_list": [
+  "which tabs are open",
+  "what tabs do i have",
+  "show me the tabs",
+  "list the tabs",
+  "tell me what tabs there are",
+  "what's in my tabs",
+  "read out the tabs",
+  "how many tabs do i have open"
+ ],
+ "read": [
+  "read me the page",
+  "read this page",
+  "read the article",
+  "read this to me",
+  "read it to me",
+  "read what it says",
+  "read the text on the page",
+  "read the page out loud"
+ ],
+ "summarize": [
+  "summarize the page",
+  "summarize the article for me",
+  "briefly, what does it say",
+  "make a summary",
+  "tell me briefly what it's about",
+  "give me a short summary",
+  "summarize this for me",
+  "summary of the page"
+ ],
+ "pixie_hide": [
+  "hide",
+  "disappear",
+  "get off the screen",
+  "hide for a moment",
+  "become invisible",
+  "don't show yourself",
+  "hide from the screen",
+  "disappear for a bit"
+ ],
+ "pixie_show": [
+  "show yourself",
+  "appear",
+  "come out on the screen",
+  "come here",
+  "where are you, show yourself",
+  "come on, appear",
+  "show up on the screen",
+  "appear on my screen"
+ ],
+ "pixie_sleep": [
+  "go to sleep",
+  "go take a nap",
+  "go to bed",
+  "sleep for a bit",
+  "get some rest",
+  "stop listening",
+  "stop listening to me",
+  "good night, go to sleep"
+ ],
+ "pixie_wake": [
+  "wake up",
+  "get up",
+  "are you awake",
+  "rise and shine",
+  "it's time to wake up",
+  "come on, wake up",
+  "come back from sleep",
+  "enough sleeping"
+ ],
+ "pixie_side": [
+  "go left",
+  "move to the left",
+  "move to the right",
+  "go to the right side",
+  "go to the right",
+  "stand on the left",
+  "go right",
+  "move to the left side"
+ ],
+ "pixie_monitor": [
+  "go to the other monitor",
+  "move to the second screen",
+  "go to the first monitor",
+  "go to the next monitor",
+  "move to the second monitor",
+  "move to the other screen",
+  "to the other screen",
+  "go to the third monitor"
+ ],
+ "voice_louder": [
+  "speak louder",
+  "louder voice",
+  "talk louder",
+  "i can't hear you, speak louder",
+  "raise your voice",
+  "make your voice louder",
+  "speak up",
+  "talk in a loud voice"
+ ],
+ "voice_quieter": [
+  "speak quieter",
+  "quieter voice",
+  "talk quieter",
+  "lower your voice",
+  "turn your voice down",
+  "don't shout, speak quietly",
+  "speak more softly",
+  "whisper more quietly"
+ ],
+ "voice_faster": [
+  "speak faster",
+  "talk faster",
+  "speed up your voice",
+  "talk a bit faster",
+  "a little faster",
+  "speed up your speech",
+  "speak more quickly",
+  "you talk too slowly"
+ ],
+ "voice_slower": [
+  "speak slower",
+  "talk slower",
+  "slow down your voice",
+  "talk more slowly",
+  "a little slower",
+  "you talk too fast",
+  "slow down the pace",
+  "pronounce it slower"
+ ],
+ "voice_who": [
+  "which voice channel am i in",
+  "who am i talking to",
+  "who's in the voice chat",
+  "who's in the channel",
+  "who's in the voice channel",
+  "who am i in voice with",
+  "who's talking in discord",
+  "who's in the voice channel right now"
+ ],
+ "browser_open": [
+  "open the browser",
+  "launch the browser",
+  "start the browser",
+  "open the internet",
+  "i want the browser",
+  "bring up the internet",
+  "open chrome",
+  "turn on the browser"
+ ],
+ "timer_cancel": [
+  "stop the timer",
+  "remove the timer",
+  "cancel the timer",
+  "turn off the alarm",
+  "stop the alarm clock",
+  "clear the timer",
+  "delete the timer",
+  "i don't want the timer anymore"
+ ],
+ "screen_look": [
+  "what's on my screen",
+  "what do you see on the screen",
+  "look at my screen",
+  "see what's on the screen",
+  "describe my screen to me",
+  "tell me what's on the monitor",
+  "what can be seen on the screen",
+  "what am i looking at right now"
+ ],
+ "mic_mode_off": [
+  "stop talking in the microphone",
+  "don't talk in discord anymore",
+  "stop speaking in the mic",
+  "get off the microphone",
+  "stop talking in discord",
+  "don't answer in the microphone",
+  "stop talking to the guys",
+  "don't talk in the chat"
+ ],
+ "yt_first": [
+  "play the first video",
+  "play the first song",
+  "start the first clip",
+  "play the first one",
+  "play the first video result",
+  "click on the first video",
+  "play the first",
+  "pick the first video and play it"
+ ],
+ "timer": [
+  "set a timer for five minutes",
+  "timer ten minutes",
+  "time me two minutes",
+  "wake me up in half an hour",
+  "set an alarm for one hour",
+  "i'll need a timer for three minutes",
+  "set a timer for thirty seconds",
+  "timer for twenty minutes"
+ ],
+ "scroll": [
+  "scroll down",
+  "scroll down the page",
+  "go down",
+  "scroll up",
+  "go up",
+  "go to the very bottom",
+  "go to the end of the page",
+  "go back to the very top"
+ ],
+ "open_result": [
+  "open the first result",
+  "open the second link",
+  "open the third result",
+  "click the first result",
+  "open result number four",
+  "go into the second result",
+  "open the last result",
+  "open the fifth site"
+ ],
+ "read_result": [
+  "read the first result",
+  "read the second result",
+  "read me the third link",
+  "read result number two",
+  "read out the first result",
+  "what does the first result say",
+  "read the last result",
+  "read me the first link"
+ ],
+ "tab_go": [
+  "go to the first tab",
+  "switch to the second tab",
+  "go to the third tab",
+  "show me the fourth tab",
+  "go back to the first tab",
+  "tab number two",
+  "go to tab three",
+  "move to the fifth tab"
+ ],
+ "yt_volume": [
+  "turn down the youtube volume",
+  "turn up youtube",
+  "youtube volume to fifty",
+  "set the video volume to thirty",
+  "turn youtube down a bit",
+  "turn the video up by ten",
+  "set youtube to twenty percent",
+  "make the music on youtube quieter"
+ ],
+ "yt_seek": [
+  "skip ten seconds forward",
+  "go back thirty seconds",
+  "jump one minute ahead",
+  "rewind five seconds",
+  "skip two minutes forward",
+  "take the video back ten seconds",
+  "move twenty seconds forward",
+  "take me back a minute"
+ ],
+ "open_site": [
+  "open youtube",
+  "open facebook",
+  "open google",
+  "go to instagram",
+  "open the netflix site",
+  "open twitch",
+  "go to github",
+  "open my email"
+ ],
+ "decoy:chat": [
+  "how are you today",
+  "tell me a joke",
+  "what's the capital of france",
+  "why is the sky blue",
+  "what do you think about cats",
+  "thank you so much",
+  "what should i cook for dinner",
+  "who are you",
+  "do you love me",
+  "good night my friend",
+  "what's twenty-five times four",
+  "what's the tallest mountain in the world",
+  "what happened yesterday",
+  "do you have any friends",
+  "tell me something interesting",
+  "what is quantum physics",
+  "how do you make pancakes",
+  "do you know what happened to me",
+  "the weather is really nice today",
+  "i don't know what to do",
+  "this game is so hard",
+  "what do you think about this",
+  "please explain to me how the internet works",
+  "help me solve the problem",
+  "is it worth learning programming"
+ ],
+ "decoy:search": [
+  "search for a pancake recipe",
+  "google the weather",
+  "find me information about volcanoes",
+  "look up graphics card prices",
+  "google how to tie a tie"
+ ],
+ "decoy:site_search": [
+  "type cats in the search box",
+  "enter new shoes in the search field",
+  "type graphics card in the search bar",
+  "type recipes in the search",
+  "search the site for headphones"
+ ],
+ "decoy:youtube": [
+  "search youtube for music to study to",
+  "play some rap on youtube",
+  "find me a cooking video on youtube",
+  "search youtube for guitar lessons",
+  "play me a song on youtube"
+ ],
+ "decoy:type": [
+  "type hello how are you",
+  "type my name on the keyboard",
+  "enter the text hello everyone",
+  "write down here that i'll be late",
+  "type good afternoon there for me"
+ ],
+ "decoy:press": [
+  "press enter",
+  "press control c",
+  "hit tab",
+  "press escape",
+  "press space"
+ ],
+ "decoy:close_app": [
+  "close discord",
+  "close steam",
+  "shut down the program",
+  "kill the process",
+  "close the calculator"
+ ],
+ "decoy:tab_close": [
+  "close the tab",
+  "close this tab",
+  "close the second tab",
+  "close the page",
+  "get rid of this tab"
+ ],
+ "decoy:browser_close": [
+  "close the browser",
+  "shut down the browser",
+  "close chrome",
+  "close the internet",
+  "stop the browser"
+ ],
+ "decoy:pixie_quit": [
+  "close yourself",
+  "shut yourself down",
+  "exit the program",
+  "stop the program",
+  "turn off the assistant"
+ ],
+ "decoy:mic_say": [
+  "say in the microphone that i'm coming",
+  "tell them i'll be late",
+  "tell the guys hello",
+  "say in discord that i'm here",
+  "tell everyone we're starting"
+ ],
+ "decoy:mic_mode_on": [
+  "talk in the microphone",
+  "talk in discord",
+  "answer in the microphone",
+  "speak in the chat",
+  "talk to the guys"
+ ],
+ "decoy:discord_msg": [
+  "send a message on discord to john",
+  "write on discord to peter that i'm coming",
+  "send mary a hello on discord",
+  "send him a message that i'm running late",
+  "message him on discord that i'm ready"
+ ],
+ "decoy:open_app": [
+  "open the discord app",
+  "launch steam",
+  "start the calculator",
+  "open notepad",
+  "launch spotify"
+ ],
+ "decoy:remind": [
+  "remind me in five minutes to turn off the oven",
+  "remind me in an hour to call mom",
+  "remind me in ten minutes about the tea",
+  "in twenty minutes remind me to leave",
+  "remind me in two hours about the meeting"
+ ],
+ "pixie_act": [
+  "dance",
+  "dance for me",
+  "start dancing",
+  "do a little dance",
+  "sit down",
+  "sit down for a bit",
+  "take a seat",
+  "stand up",
+  "stand up straight",
+  "wave",
+  "wave at me",
+  "wave hello",
+  "jump",
+  "jump for joy",
+  "cheer for me"
+ ],
+ "pixie_look": [
+  "become big",
+  "get big",
+  "grow up",
+  "show the big version",
+  "be big",
+  "get small",
+  "become small",
+  "shrink",
+  "show the small version",
+  "switch to the big version",
+  "switch to the small version",
+  "make yourself big",
+  "make yourself small"
+ ]
+}

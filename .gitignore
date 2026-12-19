@@ -1,0 +1,20 @@
+# personal data and settings (voiceprint, logs, extension key) – never in the repository
+data/
+brave_ext/config.js
+# large files downloaded by the installer / tools/fetch_models.py
+models/
+bin/
+python/
+tools/uv/
+.uv-cache/
+install.log
+# environments and caches
+.venv*/
+__pycache__/
+*.pyc
+.pytest_cache/
+.hypothesis/
+*.part
+*.log
+# packages built with tools/build_client.py
+dist/
